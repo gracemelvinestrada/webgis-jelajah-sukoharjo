@@ -45,35 +45,33 @@ Data tersebut selanjutnya diolah dan dikelola menggunakan GeoServer serta basis 
 
 ## 4. Tangkapan Layar Komponen Penting Produk
 
-![Halaman Beranda](image/beranda.png)
-Bagian ini menampilkan dokumentasi antarmuka dan fitur utama Jelajah Sukoharjo.
-
 ### 4.1 Halaman Beranda
-
+![Halaman Beranda](image/beranda.png)
 Menampilkan halaman utama sebagai pengenalan aplikasi Jelajah Sukoharjo.
 
 
 
 ### 4.2 Halaman Eksplorasi
-
+![Jelajahi](image/jelajahi.png)
 Menampilkan peta interaktif yang memuat persebaran objek wisata dan penginapan di Kabupaten Sukoharjo.
 
 
 
 ### 4.3 Informasi Objek Wisata
-
+![Objek Wisata](image/wisata.png)
 Menampilkan informasi objek wisata melalui popup yang muncul ketika titik lokasi dipilih pada peta.
 
 
 
 ### 4.4 Filter Jarak Penginapan
-
+![Tabel Penginapan](image/tabel.png)
+![Rute](image/rute.png)
 Menampilkan fitur penyaringan data penginapan berdasarkan jarak terhadap objek wisata yang dipilih.
 
 
 
 ### 4.5 Halaman Data
-
+![Halaman Data](image/data.png)
 Menampilkan tabel informasi objek wisata dan penginapan yang tersedia dalam aplikasi.
 
 
