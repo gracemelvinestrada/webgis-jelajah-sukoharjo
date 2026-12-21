@@ -1,0 +1,1769 @@
+
+/* =====================================================
+   JELAJAH SUKOHARJO
+   CUSTOM CSS - BOOTSTRAP 5.3.3
+===================================================== */
+
+/* =========================
+   1. VARIABLES & RESET
+========================= */
+
+:root {
+    --forest: #244C3B;
+    --forest-dark: #19392C;
+    --sage: #527A65;
+    --sage-light: #EAF0EA;
+    --sand: #D8C6A5;
+    --terracotta: #C77B55;
+    --ivory: #F6F4EE;
+    --white: #FFFFFF;
+    --dark: #26352D;
+    --muted: #7D867F;
+    --border: #EAE9E2;
+
+    --font-heading: 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--dark);
+    background: var(--ivory);
+    overflow-x: hidden;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+}
+
+.page.active {
+    display: block;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--sage);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+    margin-bottom: 12px;
+}
+
+/* =========================
+   2. NAVBAR
+========================= */
+
+header.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+
+    width: 100%;
+    min-height: 86px;
+    padding: 13px 5.5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid rgba(36, 76, 59, 0.07);
+    box-shadow: 0 3px 18px rgba(36, 76, 59, 0.045);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--forest);
+    color: var(--white);
+    font-size: 22px;
+}
+
+.brand-name h1 {
+    margin: 0;
+    color: var(--forest);
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.brand-name h1 span,
+.footer-brand strong span {
+    color: var(--terracotta);
+}
+
+.brand-name p {
+    margin: 3px 0 0;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+}
+
+.nav-menu .nav-link {
+    position: relative;
+    padding: 9px 0;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav-menu .nav-link:hover,
+.nav-menu .nav-link.active {
+    color: var(--forest);
+}
+
+.nav-menu .nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 1px;
+    width: 18px;
+    height: 2px;
+    border-radius: 5px;
+    background: var(--terracotta);
+}
+
+.nav-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 19px;
+    border: 0;
+    border-radius: 7px;
+    background: var(--forest);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.nav-button:hover {
+    background: var(--sage);
+    transform: translateY(-2px);
+}
+
+/* =========================
+   3. HERO
+========================= */
+
+.hero {
+    position: relative;
+    min-height: 590px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    background-image: url("./image/cover.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(20, 48, 36, 0.91) 0%,
+            rgba(20, 48, 36, 0.72) 48%,
+            rgba(20, 48, 36, 0.24) 100%
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 610px;
+    color: var(--white);
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 23px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.hero-label-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--sand);
+}
+
+.hero-content h2 {
+    margin: 0 0 20px;
+    font-family: var(--font-heading);
+    font-size: clamp(38px, 5vw, 61px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.hero-content h2 span {
+    color: #E2CBAA;
+}
+
+.hero-content > p {
+    max-width: 550px;
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 13px 22px;
+    border: 1px solid var(--terracotta);
+    border-radius: 7px;
+    background: var(--terracotta);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.primary-button:hover {
+    border-color: #AD6543;
+    background: #AD6543;
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 7px;
+    background: transparent;
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.secondary-button:hover {
+    background: rgba(255, 255, 255, 0.13);
+    color: var(--white);
+}
+
+.hero-bottom {
+    position: absolute;
+    z-index: 2;
+    right: 5.5%;
+    bottom: 25px;
+    left: 5.5%;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* =========================
+   4. INTRO / ABOUT
+========================= */
+
+.intro-section {
+    padding: 90px 8%;
+    background: var(--ivory);
+}
+
+.intro-heading h2 {
+    max-width: 530px;
+    margin: 0;
+    color: var(--forest);
+    font-family: var(--font-heading);
+    font-size: clamp(27px, 3vw, 39px);
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -1px;
+}
+
+.intro-description {
+    max-width: 540px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.95;
+}
+
+/* =========================
+   5. FEATURES
+========================= */
+
+.features-section {
+    padding: 75px 8% 95px;
+    background: var(--white);
+}
+
+.section-title {
+    max-width: 650px;
+    margin: 0 auto 42px;
+}
+
+.section-title h2 {
+    margin: 0 0 12px;
+    color: var(--forest);
+    font-family: var(--font-heading);
+    font-size: clamp(25px, 3vw, 35px);
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.section-title p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.feature-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--white);
+    box-shadow: 0 4px 15px rgba(36, 76, 59, 0.035);
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(36, 76, 59, 0.09);
+}
+
+.feature-card .card-body {
+    padding: 29px;
+}
+
+.feature-icon {
+    width: 47px;
+    height: 47px;
+    margin-bottom: 22px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--sage-light);
+    color: var(--forest);
+    font-size: 22px;
+}
+
+.feature-card h3 {
+    margin-bottom: 12px;
+    color: var(--forest);
+    font-family: var(--font-heading);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.feature-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =========================
+   6. CTA
+========================= */
+
+.cta-section {
+    padding: 65px 8%;
+    background: var(--forest);
+}
+
+.cta-section .section-label {
+    color: #D8C6A5;
+}
+
+.cta-section h2 {
+    margin: 0 0 10px;
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: clamp(25px, 3vw, 35px);
+    font-weight: 800;
+}
+
+.cta-section p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 14px;
+}
+
+/* =========================
+   7. FOOTER
+========================= */
+
+.footer {
+    padding: 28px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: var(--forest-dark);
+    color: var(--white);
+}
+
+.footer-brand strong {
+    font-family: var(--font-heading);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.footer-brand p {
+    margin: 4px 0 0;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 11px;
+}
+
+.footer > p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 11px;
+}
+
+/* =========================
+   8. EXPLORE HEADING
+========================= */
+
+.explore-heading {
+    padding: 35px 5%;
+    background: var(--ivory);
+}
+
+.explore-heading h2,
+.data-heading h2 {
+    margin: 0 0 9px;
+    color: var(--forest);
+    font-family: var(--font-heading);
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.explore-heading p,
+.data-heading p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.back-button {
+    padding: 11px 17px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: var(--white);
+    color: var(--forest);
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.back-button:hover {
+    border-color: var(--forest);
+    background: var(--forest);
+    color: var(--white);
+}
+
+/* =========================
+   9. WEBGIS LAYOUT
+========================= */
+
+.webgis-container {
+    width: 92%;
+    height: 630px;
+    min-height: 530px;
+    margin: 0 auto 35px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: var(--white);
+    box-shadow: 0 5px 22px rgba(36, 76, 59, 0.07);
+}
+
+.webgis-container > .row {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.webgis-container > .row > .sidebar,
+.webgis-container > .row > .map-section {
+    height: 100%;
+    min-width: 0;
+}
+
+/* =========================
+   10. SIDEBAR
+========================= */
+
+.sidebar {
+    flex: 0 0 320px;
+    width: 320px;
+    max-width: 320px;
+    min-width: 280px;
+    padding: 27px 23px 20px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background: var(--white);
+    border-right: 1px solid var(--border);
+}
+
+.sidebar .intro {
+    margin-bottom: 28px;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--terracotta);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.sidebar .intro h2 {
+    margin: 0 0 12px;
+    color: var(--forest);
+    font-family: var(--font-heading);
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.35;
+    letter-spacing: -0.5px;
+}
+
+.sidebar .intro p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.search-section {
+    margin-bottom: 25px;
+}
+
+.sidebar .form-label {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--dark);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.select-wrapper {
+    position: relative;
+}
+
+.select-wrapper .field-icon {
+    position: absolute;
+    top: 50%;
+    left: 13px;
+    z-index: 2;
+    color: var(--sage);
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.select-wrapper .form-select {
+    min-height: 46px;
+    padding: 10px 35px 10px 39px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    color: var(--dark);
+    background-color: var(--white);
+    font-size: 12px;
+    box-shadow: none;
+}
+
+.select-wrapper .form-select:focus {
+    border-color: var(--sage);
+    box-shadow: 0 0 0 3px rgba(82, 122, 101, 0.1);
+}
+
+/* =========================
+   11. DISTANCE FILTER
+========================= */
+
+.filter-section {
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.filter-section .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    text-align: left;
+}
+
+.filter-section .section-heading h3 {
+    margin: 0;
+    color: var(--forest);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.subtle-text {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.filter-options {
+    gap: 7px !important;
+}
+
+.filter-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 11px;
+    border: 1px solid #DCE5DC;
+    border-radius: 6px;
+    background: var(--white);
+    color: var(--forest);
+    font-size: 11px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    border-color: var(--forest);
+    background: var(--forest);
+    color: var(--white);
+}
+
+.filter-btn.btn-outline-success {
+    --bs-btn-color: var(--forest);
+    --bs-btn-border-color: #DCE5DC;
+    --bs-btn-hover-bg: var(--forest);
+    --bs-btn-hover-border-color: var(--forest);
+    --bs-btn-hover-color: var(--white);
+}
+
+.filter-btn.btn-outline-success.active {
+    background: var(--forest);
+    border-color: var(--forest);
+    color: var(--white);
+}
+
+.filter-dot {
+    width: 7px;
+    height: 7px;
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.filter-dot.dekat {
+    background: #5C9B70;
+}
+
+.filter-dot.sedang {
+    background: #D6A34F;
+}
+
+.filter-dot.jauh {
+    background: #C87865;
+}
+
+.filter-btn.active .filter-dot {
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.3);
+}
+
+/* =========================
+   12. SIDEBAR FOOTER
+========================= */
+
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 25px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    border-top: 1px solid var(--border);
+}
+
+.sidebar-footer > span {
+    color: var(--terracotta);
+    font-size: 17px;
+}
+
+.sidebar-footer p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 10px;
+}
+
+/* =========================
+   13. MAP
+========================= */
+
+.map-section {
+    position: relative;
+    flex: 1 1 auto;
+    width: auto;
+    max-width: none;
+    min-width: 0;
+    height: 100%;
+    padding: 0 !important;
+    background: #E8ECE8;
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+    min-height: 530px;
+    z-index: 1;
+    background: #E8ECE8;
+}
+
+.leaflet-container {
+    font-family: var(--font-body);
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: 9px;
+}
+
+.leaflet-popup-content {
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.leaflet-popup-content strong {
+    color: var(--forest);
+}
+
+.leaflet-control-zoom a {
+    color: var(--forest) !important;
+}
+
+/* =========================
+   14. MAP LEGEND
+========================= */
+
+.map-legend {
+    position: absolute;
+    z-index: 500;
+    right: 17px;
+    bottom: 30px;
+    min-width: 155px;
+    padding: 14px 16px;
+    border: 1px solid rgba(36, 76, 59, 0.08);
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 3px 14px rgba(0, 0, 0, 0.09);
+}
+
+.legend-title {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--forest);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.map-legend > div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 8px;
+    color: var(--dark);
+    font-size: 13px;
+}
+
+.legend-marker {
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    border: 2px solid var(--white);
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+
+.legend-marker.wisata {
+    background: var(--terracotta);
+}
+
+.legend-marker.penginapan {
+    background: var(--forest);
+}
+
+.legend-line {
+    width: 17px;
+    height: 3px;
+    display: inline-block;
+    border-radius: 5px;
+    background: #D6A34F;
+}
+
+.map-credit {
+    position: absolute;
+    z-index: 500;
+    right: 8px;
+    bottom: 4px;
+    padding: 3px 6px;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #555;
+    font-size: 9px;
+}
+
+/* =========================
+   15. ACCOMMODATION RESULTS
+========================= */
+
+.accommodation-results-section {
+    width: 92%;
+    margin: 0 auto 55px;
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--white);
+    box-shadow: 0 4px 18px rgba(36, 76, 59, 0.045);
+}
+
+.results-header {
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.results-header h3 {
+    margin: 0 0 7px;
+    color: var(--forest);
+    font-family: var(--font-heading);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.results-header p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.result-count {
+    min-width: 40px;
+    height: 40px;
+    padding: 0 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: var(--sage-light);
+    color: var(--forest);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.results-description {
+    padding: 16px 0;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.accommodation-table-wrapper {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.accommodation-table {
+    margin: 0;
+    vertical-align: middle;
+}
+
+.accommodation-table thead th {
+    padding: 14px 13px;
+    border-bottom: 1px solid var(--border);
+    background: var(--sage-light);
+    color: var(--forest);
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.accommodation-table tbody td {
+    padding: 13px;
+    color: var(--dark);
+    font-size: 12px;
+}
+
+.accommodation-table tbody tr:hover {
+    background: #F7F9F6;
+}
+
+.table-loading {
+    padding: 25px !important;
+    color: var(--muted) !important;
+}
+
+/* =========================
+   16. DATA PAGE
+========================= */
+
+.data-page-container {
+    width: 92%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 42px 0 60px;
+}
+
+.data-heading {
+    margin-bottom: 30px;
+}
+
+.data-summary {
+    margin-bottom: 28px;
+}
+
+.data-summary-card {
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    background: var(--white);
+    box-shadow: 0 4px 15px rgba(36, 76, 59, 0.035);
+}
+
+.data-summary-card .card-body {
+    padding: 22px 24px;
+}
+
+.data-summary-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: var(--sage-light);
+    color: var(--forest);
+    font-size: 21px;
+}
+
+.data-summary-card span:not(.data-summary-icon) {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.data-summary-card h3 {
+    margin: 4px 0 0;
+    color: var(--forest);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    font-weight: 800;
+}
+
+/* =========================
+   17. DATA TABLE SECTION
+========================= */
+
+.data-table-section {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--white);
+    box-shadow: 0 4px 18px rgba(36, 76, 59, 0.04);
+}
+
+.data-table-section > .card-body {
+    padding: 27px;
+}
+
+.data-table-heading {
+    margin-bottom: 23px;
+}
+
+.data-table-heading h3 {
+    margin: 0 0 7px;
+    color: var(--forest);
+    font-family: var(--font-heading);
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.data-table-heading p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.data-search-wrapper {
+    min-height: 43px;
+}
+
+.data-search-wrapper .input-group-text {
+    border-color: var(--border);
+    background: var(--white);
+    color: var(--sage);
+}
+
+.data-search-wrapper .form-control {
+    border-color: var(--border);
+    font-size: 12px;
+    box-shadow: none;
+}
+
+.data-search-wrapper .form-control:focus {
+    border-color: var(--sage);
+}
+
+.data-tabs {
+    margin-bottom: 22px;
+}
+
+.data-tabs .btn {
+    padding: 10px 16px;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.data-tabs .btn-success {
+    border-color: var(--forest);
+    background: var(--forest);
+    color: var(--white);
+}
+
+.data-tabs .btn-outline-success {
+    border-color: #DCE5DC;
+    color: var(--forest);
+}
+
+.data-tabs .btn-outline-success:hover {
+    border-color: var(--forest);
+    background: var(--forest);
+    color: var(--white);
+}
+
+.table-information {
+    margin-bottom: 14px;
+}
+
+.table-information h4 {
+    margin: 0 0 5px;
+    color: var(--forest);
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.table-information p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+#dataTableCount {
+    padding: 7px 11px;
+    border-radius: 6px;
+    color: var(--forest) !important;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.data-table-wrapper {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.data-table {
+    margin: 0;
+    vertical-align: middle;
+}
+
+.data-table thead th {
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--border);
+    background: var(--sage-light);
+    color: var(--forest);
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.data-table tbody td {
+    padding: 12px;
+    color: var(--dark);
+    font-size: 11px;
+}
+
+.data-table tbody tr:hover {
+    background: #F7F9F6;
+}
+
+.table-empty {
+    padding: 25px !important;
+    color: var(--muted) !important;
+}
+
+/* =========================
+   18. DATA PAGINATION
+========================= */
+
+.data-pagination {
+    margin-top: 20px;
+}
+
+#paginationInfo {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+#paginationControls .btn {
+    min-width: 32px;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: var(--white);
+    color: var(--forest);
+    font-size: 11px;
+}
+
+#paginationControls .btn:hover,
+#paginationControls .btn.active {
+    border-color: var(--forest);
+    background: var(--forest);
+    color: var(--white);
+}
+
+/* =========================
+   19. DATA SOURCE
+========================= */
+
+.data-source {
+    margin-top: 24px;
+    padding: 19px 21px;
+    border: 1px solid #E1E9E0;
+    border-radius: 9px;
+    background: var(--sage-light);
+}
+
+.data-source > span {
+    color: var(--terracotta);
+    font-size: 18px;
+}
+
+.data-source strong {
+    color: var(--forest);
+    font-size: 12px;
+}
+
+.data-source p {
+    margin: 5px 0 0;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* =========================
+   20. SCROLLBAR
+========================= */
+
+.sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: #D8E0D8;
+}
+
+/* =========================
+   21. RESPONSIVE TABLET
+========================= */
+
+@media (max-width: 991.98px) {
+
+    header.navbar {
+        padding: 13px 4%;
+        gap: 15px;
+    }
+
+    .nav-menu {
+        gap: 18px;
+    }
+
+    .webgis-container {
+        height: auto;
+        min-height: 0;
+    }
+
+    .webgis-container > .row {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        height: auto;
+    }
+
+    .webgis-container > .row > .sidebar {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        height: auto;
+        max-height: none;
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .webgis-container > .row > .map-section {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 100%;
+        height: 520px;
+        min-height: 520px;
+    }
+
+    #map {
+        height: 520px;
+        min-height: 520px;
+    }
+
+    .sidebar-footer {
+        margin-top: 25px;
+    }
+}
+
+/* =========================
+   22. RESPONSIVE MOBILE
+========================= */
+
+@media (max-width: 767.98px) {
+
+    header.navbar {
+        min-height: auto;
+        flex-wrap: wrap;
+        padding: 12px 5%;
+    }
+
+    .brand {
+        gap: 9px;
+    }
+
+    .brand-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+    }
+
+    .brand-name h1 {
+        font-size: 17px;
+    }
+
+    .brand-name p {
+        font-size: 9px;
+    }
+
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        border-top: 1px solid var(--border);
+        padding-top: 8px;
+    }
+
+    .nav-menu .nav-link {
+        font-size: 11px;
+    }
+
+    .nav-button {
+        padding: 9px 12px;
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 75px 7%;
+    }
+
+    .hero-content h2 {
+        font-size: 39px;
+        letter-spacing: -1.3px;
+    }
+
+    .hero-content > p {
+        font-size: 13px;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        gap: 5px;
+        font-size: 8px;
+    }
+
+    .intro-section {
+        padding: 60px 7%;
+    }
+
+    .features-section {
+        padding: 60px 7%;
+    }
+
+    .cta-section {
+        padding: 48px 7%;
+    }
+
+    .footer {
+        padding: 25px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .explore-heading {
+        padding: 27px 5%;
+    }
+
+    .explore-heading h2,
+    .data-heading h2 {
+        font-size: 25px;
+    }
+
+    .webgis-container {
+        width: 94%;
+        margin-bottom: 25px;
+        border-radius: 9px;
+    }
+
+    .sidebar {
+        padding: 23px 19px;
+    }
+
+    .map-section,
+    #map {
+        height: 440px;
+        min-height: 440px;
+    }
+
+    .map-legend {
+        right: 10px;
+        bottom: 27px;
+        padding: 10px 12px;
+    }
+
+    .accommodation-results-section {
+        width: 94%;
+        padding: 18px;
+    }
+
+    .results-header h3 {
+        font-size: 19px;
+    }
+
+    .data-page-container {
+        width: 94%;
+        padding-top: 30px;
+    }
+
+    .data-table-section > .card-body {
+        padding: 17px;
+    }
+
+    .data-table-heading h3 {
+        font-size: 18px;
+    }
+}
+
+/* =========================
+   23. SMALL MOBILE
+========================= */
+
+@media (max-width: 420px) {
+
+    .nav-button {
+        padding: 8px 10px;
+    }
+
+    .nav-button i {
+        display: none;
+    }
+
+    .hero-content h2 {
+        font-size: 34px;
+    }
+
+    .hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-actions .btn {
+        justify-content: center;
+    }
+
+    .filter-options {
+        gap: 6px !important;
+    }
+
+    .filter-btn {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    .map-section,
+    #map {
+        height: 390px;
+        min-height: 390px;
+    }
+
+    .accommodation-results-section {
+        padding: 14px;
+    }
+
+    .data-table-section > .card-body {
+        padding: 13px;
+    }
+}
+
+
+/* =========================================
+   TYPOGRAPHY REFINEMENT
+========================================= */
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #26352D;
+}
+
+/* Navbar */
+.nav-link {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.nav-button {
+    font-size: 15px;
+}
+
+/* Hero */
+.hero-content h2 {
+    font-size: clamp(42px, 5vw, 60px);
+    line-height: 1.15;
+    letter-spacing: -1.8px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 580px;
+}
+
+.hero-label,
+.hero-bottom {
+    font-size: 13px;
+}
+
+/* Section headings */
+.section-label {
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.intro-heading h2,
+.section-title h2,
+.cta-section h2 {
+    font-size: clamp(27px, 3vw, 34px);
+    line-height: 1.3;
+    letter-spacing: -0.7px;
+}
+
+.intro-description,
+.section-title p,
+.cta-section p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Feature cards */
+.feature-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.feature-card p {
+    font-size: 15.5px;
+    line-height: 1.75;
+}
+
+/* Explore page */
+.explore-heading h2,
+.data-heading h2 {
+    font-size: 36px;
+    line-height: 1.25;
+    letter-spacing: -0.8px;
+}
+
+.explore-heading p,
+.data-heading p {
+    font-size: 16px;
+}
+
+/* Sidebar */
+.sidebar .intro h2 {
+    font-size: 26px;
+    line-height: 1.35;
+}
+
+.sidebar .intro p {
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.sidebar .eyebrow,
+.sidebar .form-label,
+.sidebar .section-heading h3,
+.sidebar .subtle-text {
+    font-size: 14px;
+}
+
+.filter-btn {
+    font-size: 14px;
+}
+
+/* Accommodation results */
+.results-header h3 {
+    font-size: 27px;
+}
+
+.results-header p,
+.results-description {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.accommodation-table th {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.accommodation-table td {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Data page */
+.data-summary-card span {
+    font-size: 15px;
+}
+
+.data-summary-card h3 {
+    font-size: 30px;
+}
+
+.data-table-heading h3 {
+    font-size: 25px;
+}
+
+.data-table-heading p,
+.table-information p {
+    font-size: 15px;
+}
+
+.data-table th {
+    font-size: 14px;
+}
+
+.data-table td {
+    font-size: 15px;
+}
+
+.data-search-wrapper input {
+    font-size: 15px;
+}
+
+.data-tab {
+    font-size: 14px;
+}
+
+.data-pagination,
+.data-source p {
+    font-size: 14px;
+}
+
+/* Footer */
+.footer p {
+    font-size: 14px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .hero-content h2 {
+        font-size: 42px;
+    }
+
+    .explore-heading h2,
+    .data-heading h2 {
+        font-size: 30px;
+    }
+
+    .intro-heading h2,
+    .section-title h2,
+    .cta-section h2 {
+        font-size: 27px;
+    }
+
+    .hero-content p,
+    .intro-description {
+        font-size: 15px;
+    }
+}
+
+/* =========================================
+   FULLSCREEN HERO SECTION
+========================================= */
+
+.hero {
+    width: 100%;
+    height: calc(100vh - 76px);
+    min-height: 600px;
+    position: relative;
+    overflow: hidden;
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+/* Pastikan overlay memenuhi foto */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+}
+
+/* Posisi konten utama */
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Tulisan bagian bawah */
+.hero-bottom {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 25px;
+    z-index: 2;
+}
+
+/* Tampilan mobile */
+@media (max-width: 768px) {
+    .hero {
+        height: calc(100svh - 70px);
+        min-height: 550px;
+        background-position: center center;
+    }
+
+    .hero-bottom {
+        bottom: 18px;
+    }
+}
+
+/* =========================================
+   NAVBAR BRAND LOGO
+========================================= */
+
+.brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.brand-logo {
+    display: block;
+    width: 240px;
+    height: auto;
+    max-height: 65px;
+    object-fit: contain;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .brand-logo {
+        width: 185px;
+        max-height: 55px;
+    }
+}
