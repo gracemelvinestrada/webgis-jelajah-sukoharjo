@@ -31,21 +31,17 @@ Pengembangan Jelajah Sukoharjo memanfaatkan beberapa teknologi berikut:
 | MySQL            | Menyimpan dan mengelola data spasial maupun atribut.                   |
 | XAMPP            | Menjalankan server lokal dan layanan basis data selama pengembangan.   |
 
-## 3. Sumber Data
+3. Sumber Data
 
-Data yang digunakan dalam pengembangan Jelajah Sukoharjo mencakup data spasial dan atribut yang berkaitan dengan wilayah serta fasilitas pariwisata Kabupaten Sukoharjo.
+Seluruh data yang digunakan dalam pengembangan Jelajah Sukoharjo diperoleh dari Pusat Informasi Sumber Daya Air (PISDA) Kabupaten Sukoharjo. Data yang dimanfaatkan mencakup data spasial dan atribut yang berkaitan dengan wilayah administrasi, jaringan jalan, serta fasilitas pariwisata di Kabupaten Sukoharjo.
 
+Data yang digunakan meliputi:
+Batas Administrasi Kecamatan: Menampilkan pembagian wilayah administrasi kecamatan di Kabupaten Sukoharjo.
+Jaringan Jalan: Menampilkan persebaran jaringan jalan sebagai pendukung orientasi lokasi.
+Objek Wisata: Menampilkan lokasi dan informasi objek wisata di Kabupaten Sukoharjo.
+Penginapan: Menampilkan persebaran lokasi penginapan sebagai fasilitas pendukung pariwisata.
 
-
-Data utama yang digunakan meliputi:
-
-- **Batas Administrasi Kecamatan:** Menampilkan pembagian wilayah administrasi kecamatan di Kabupaten Sukoharjo.
-- **Jaringan Jalan:** Menampilkan informasi jaringan jalan sebagai pendukung orientasi lokasi.
-- **Objek Wisata:** Menampilkan lokasi dan informasi objek wisata di Kabupaten Sukoharjo.
-- **Penginapan:** Menampilkan persebaran lokasi penginapan sebagai fasilitas pendukung pariwisata.
-- **Data Rute dan Jarak:** Digunakan untuk mendukung informasi jarak antara penginapan dan objek wisata.
-
-Data tersebut dikelola melalui GeoServer dan basis data MySQL untuk kemudian ditampilkan pada aplikasi WebGIS.
+Data tersebut selanjutnya diolah dan dikelola menggunakan GeoServer serta basis data MySQL untuk ditampilkan dalam aplikasi WebGIS.
 
 ## 4. Tangkapan Layar Komponen Penting Produk
 
