@@ -36,10 +36,10 @@ Pengembangan Jelajah Sukoharjo memanfaatkan beberapa teknologi berikut:
 Seluruh data yang digunakan dalam pengembangan Jelajah Sukoharjo diperoleh dari Pusat Informasi Sumber Daya Air (PISDA) Kabupaten Sukoharjo. Data yang dimanfaatkan mencakup data spasial dan atribut yang berkaitan dengan wilayah administrasi, jaringan jalan, serta fasilitas pariwisata di Kabupaten Sukoharjo.
 
 Data yang digunakan meliputi:
-Batas Administrasi Kecamatan: Menampilkan pembagian wilayah administrasi kecamatan di Kabupaten Sukoharjo.
-Jaringan Jalan: Menampilkan persebaran jaringan jalan sebagai pendukung orientasi lokasi.
-Objek Wisata: Menampilkan lokasi dan informasi objek wisata di Kabupaten Sukoharjo.
-Penginapan: Menampilkan persebaran lokasi penginapan sebagai fasilitas pendukung pariwisata.
+- Batas Administrasi Kecamatan: Menampilkan pembagian wilayah administrasi kecamatan di Kabupaten Sukoharjo.
+- Jaringan Jalan: Menampilkan persebaran jaringan jalan sebagai pendukung orientasi lokasi.
+- Objek Wisata: Menampilkan lokasi dan informasi objek wisata di Kabupaten Sukoharjo.
+- Penginapan: Menampilkan persebaran lokasi penginapan sebagai fasilitas pendukung pariwisata.
 
 Data tersebut selanjutnya diolah dan dikelola menggunakan GeoServer serta basis data MySQL untuk ditampilkan dalam aplikasi WebGIS.
 
