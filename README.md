@@ -31,7 +31,7 @@ Pengembangan Jelajah Sukoharjo memanfaatkan beberapa teknologi berikut:
 | MySQL            | Menyimpan dan mengelola data spasial maupun atribut.                   |
 | XAMPP            | Menjalankan server lokal dan layanan basis data selama pengembangan.   |
 
-3. Sumber Data
+## 3. Sumber Data
 
 Seluruh data yang digunakan dalam pengembangan Jelajah Sukoharjo diperoleh dari Pusat Informasi Sumber Daya Air (PISDA) Kabupaten Sukoharjo. Data yang dimanfaatkan mencakup data spasial dan atribut yang berkaitan dengan wilayah administrasi, jaringan jalan, serta fasilitas pariwisata di Kabupaten Sukoharjo.
 
