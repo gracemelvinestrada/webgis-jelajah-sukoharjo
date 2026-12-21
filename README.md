@@ -45,6 +45,7 @@ Data tersebut selanjutnya diolah dan dikelola menggunakan GeoServer serta basis 
 
 ## 4. Tangkapan Layar Komponen Penting Produk
 
+![Halaman Beranda](image/beranda.png)
 Bagian ini menampilkan dokumentasi antarmuka dan fitur utama Jelajah Sukoharjo.
 
 ### 4.1 Halaman Beranda
